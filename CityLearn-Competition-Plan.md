@@ -27,8 +27,8 @@ Here we will design our RL agent. Possible techniques to investigate:
 * Write-up conference paper for eSIM2020 in Vancouver based on findings from participating in CityLearn competition on the suitability and relevance of multi-agent reinforcement learning for demand response.
 
 ## Work list:
-   * Anjukan Kathirgamanathan - One building, Q-learning (start with own E+ 'Large Office' Building co-simulation?).
-   * Matias Quintana - XX
+   * Anju - One building, Q-learning (start with own E+ 'Large Office' Building co-simulation?).
+   * Matias - XX
    * PJ - XX
 
 ## Timeline
