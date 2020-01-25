@@ -5,6 +5,7 @@ This repository is for Team XXs submission to the [CityLearn competition](https:
 #### Design Phases:
 
 * Phase 1 - In this phase, we will familiarise ourselves with reinforcement learning and its application to demand response. Some tutorials and theory are listed below:
+
 **Tutorials:**
 - [Q-learning Pytorch](https://pytorch.org/tutorials/intermediate/reinforcement_q_learning.html)
 
