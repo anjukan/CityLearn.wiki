@@ -20,10 +20,9 @@ Here we will design our RL agent. Possible techniques to investigate:
 - Action selection: epsilon-greedy, Soft-max, Tree-search, Greedy
 - Electricity prices: Stochastic and Deterministic
 
-## Objectives in this phase (Phase 2):
+## Submission Phases:
 
-
-#### Write-up Phase
+### Write-up Phase
 
 * Write-up conference paper for eSIM2020 in Vancouver based on findings from participating in CityLearn competition on the suitability and relevance of multi-agent reinforcement learning for demand response.
 
