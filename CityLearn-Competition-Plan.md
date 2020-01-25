@@ -2,17 +2,19 @@
 
 This repository is for Team XXs submission to the [CityLearn competition](https://sites.google.com/view/citylearnchallenge).
 
-#### Design Phases:
+## Design Phases:
 
-* Phase 1 - In this phase, we will familiarise ourselves with reinforcement learning and its application to demand response. Some tutorials and theory are listed below:
+### Phase 1 
+In this phase, we will familiarise ourselves with reinforcement learning and its application to demand response. Some tutorials and theory are listed below:
 
 **Tutorials:**
 - [Q-learning Pytorch](https://pytorch.org/tutorials/intermediate/reinforcement_q_learning.html)
 
-Theory:
+**Theory:**
 - [Actor-Critic](https://medium.com/@asteinbach/rl-introduction-simple-actor-critic-for-continuous-actions-4e22afb712)
 
-* Phase 2 - Here we will design our RL agent. Possible techniques to investigate:
+### Phase 2 
+Here we will design our RL agent. Possible techniques to investigate:
 - Single-Agent (SA) and Multi-Agent (MA) approaches
 - Learning algorithm: Q-learning, TD, Actor-Critic, Policy-iteration, Sarsa, BRL, Fuzzy Q-learning, W-learning, Monte-Carlo, Deep-transfer Q-learning
 - Action selection: epsilon-greedy, Soft-max, Tree-search, Greedy
