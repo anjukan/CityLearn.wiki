@@ -1,6 +1,6 @@
-# CityLearn - Team XX
+# CityLearn - Team ProtoBUDS
 
-This repository is for Team XXs submission to the [CityLearn competition](https://sites.google.com/view/citylearnchallenge).
+This repository is for Team ProtoBUDs submission to the [CityLearn competition](https://sites.google.com/view/citylearnchallenge).
 
 ## Design Phases:
 
@@ -34,6 +34,6 @@ Here we will design our RL agent. Possible techniques to investigate:
 ## Timeline
 - Jan 15, 2020 - Release of Design Dataset for Competition
 - Jan 31, 2020 - Register team officially
-- Mar 1, 2020 - Full papers due for [eSim2020 conference](http://esim2020.sala.ubc.ca/)
+- Mar 8, 2020 - Full papers due for [eSim2020 conference](http://esim2020.sala.ubc.ca/)
 - Mar 15, 2020 - Last day of leaderboard feedback
 - Mar 31, 2020 - Final submission due
