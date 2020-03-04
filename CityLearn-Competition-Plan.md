@@ -7,12 +7,6 @@ This repository is for Team ProtoBUDs submission to the [CityLearn competition](
 ### Phase 1 
 In this phase, we will familiarise ourselves with reinforcement learning and its application to demand response. Some tutorials and theory are listed below:
 
-**Tutorials:**
-- [Q-learning Pytorch](https://pytorch.org/tutorials/intermediate/reinforcement_q_learning.html)
-
-**Theory:**
-- [Actor-Critic](https://medium.com/@asteinbach/rl-introduction-simple-actor-critic-for-continuous-actions-4e22afb712)
-
 ### Phase 2 
 Here we will design our RL agent. Possible techniques to investigate:
 - Single-Agent (SA) and Multi-Agent (MA) approaches
