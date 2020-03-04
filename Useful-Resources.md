@@ -2,6 +2,8 @@
 
 ### Courses 
 
+- [David Silver - UCL Course ](http://www0.cs.ucl.ac.uk/staff/d.silver/web/Teaching.html)
+
 ### Papers
 
 ### Tutorials
@@ -13,3 +15,4 @@
 ### Other
 
 - [Hacks for training RL systems from John Schulman's lecture at Deep RL Bootcamp (Aug 2017)](https://github.com/williamFalcon/DeepRLHacks)
+- [Lessons Learned Reproducing a Deep Reinforcement Learning Paper](http://amid.fish/reproducing-deep-rl?fbclid=IwAR1VPZm3FSTrV8BZ4UdFc2ExZy0olusmaewmloTPhpA4QOnHKRI2LLOz3mM)
