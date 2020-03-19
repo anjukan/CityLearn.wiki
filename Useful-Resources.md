@@ -7,6 +7,9 @@
 
 ### Papers
 
+- [Vázquez-Canteli, J.R., and Nagy, Z., “Reinforcement Learning for Demand Response: A Review of algorithms and modeling techniques”, Applied Energy 235, 1072-1089, 2019.](https://www.sciencedirect.com/science/article/pii/S0306261918317082)
+- [Vázquez-Canteli, J.R., Ulyanin, S., Kämpf J., and Nagy, Z., “Fusing TensorFlow with building energy simulation for intelligent energy management in smart cities”, Sustainable Cities and Society, 2018.](https://www.sciencedirect.com/science/article/pii/S2210670718314380)
+
 ### Tutorials
 
 - [Q-learning Pytorch](https://pytorch.org/tutorials/intermediate/reinforcement_q_learning.html)
