@@ -3,6 +3,7 @@
 ### Courses 
 
 - [David Silver - UCL Course ](http://www0.cs.ucl.ac.uk/staff/d.silver/web/Teaching.html)
+- [Deep Reinforcement Learning - Berkeley Course ](https://sites.google.com/view/deep-rl-bootcamp/lectures)
 
 ### Papers
 
