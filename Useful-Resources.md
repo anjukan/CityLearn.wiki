@@ -9,6 +9,8 @@
 
 - [Vázquez-Canteli, J.R., and Nagy, Z., “Reinforcement Learning for Demand Response: A Review of algorithms and modeling techniques”, Applied Energy 235, 1072-1089, 2019.](https://www.sciencedirect.com/science/article/pii/S0306261918317082)
 - [Vázquez-Canteli, J.R., Ulyanin, S., Kämpf J., and Nagy, Z., “Fusing TensorFlow with building energy simulation for intelligent energy management in smart cities”, Sustainable Cities and Society, 2018.](https://www.sciencedirect.com/science/article/pii/S2210670718314380)
+- [Lillicrap, T. P., Hunt, J. J., Pritzel, A., Heess, N., Erez, T., Tassa, Y., Silver, D. & Wierstra, D. Continuous control with deep reinforcement learning. In Y. Bengio & Y. LeCun (eds.), ICLR, 2015.](https://arxiv.org/abs/1509.02971)
+- [Barth-Maron, G., Hoffman, M.W., Budden, D., Dabney, W., Horgan, D., Dhruva, T., Muldal, A., Heess, N.M., & Lillicrap, T.P. Distributed Distributional Deterministic Policy Gradients. ArXiv, abs/1804.08617. 2018.](https://arxiv.org/abs/1804.08617)
 
 ### Tutorials
 
